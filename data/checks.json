@@ -50,6 +50,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 451
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -198,6 +204,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 1039
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -298,6 +310,12 @@
   "animekai": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 457
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -400,6 +418,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -498,8 +522,14 @@
     ]
   },
   "annas": {
-    "failures": 16,
+    "failures": 17,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 0,
+        "ms": 151
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -602,6 +632,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 476
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -702,6 +738,12 @@
   "ntvstream": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 200,
+        "ms": 4375
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
@@ -804,6 +846,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 125
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -904,6 +952,12 @@
   "libgen": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 1467
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -1006,6 +1060,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 1065
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -1106,6 +1166,12 @@
   "steamrip": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 513
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -1208,6 +1274,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -1306,8 +1378,14 @@
     ]
   },
   "gamebounty": {
-    "failures": 16,
+    "failures": 17,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 0,
+        "ms": 8001
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -1407,8 +1485,14 @@
     ]
   },
   "zlibrary": {
-    "failures": 16,
+    "failures": 17,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 503,
+        "ms": 1167
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -1555,8 +1639,14 @@
     ]
   },
   "lectures": {
-    "failures": 16,
+    "failures": 17,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 0,
+        "ms": 8001
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -1659,6 +1749,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 186
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
         "code": 403,
@@ -1747,6 +1843,12 @@
   "fmhy-guide": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 144
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -1848,6 +1950,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 76
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -1936,6 +2044,12 @@
   "mitocw": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 62
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -2026,6 +2140,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 414
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2102,6 +2222,12 @@
   "free-books": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 399
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -2192,6 +2318,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 552
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2281,6 +2413,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2363,6 +2501,12 @@
   "safety": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -2447,6 +2591,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2529,6 +2679,12 @@
   "changelog": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -2613,6 +2769,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 0
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2696,6 +2858,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 82
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2772,6 +2940,12 @@
   "cuet-archive": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 229
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -2850,6 +3024,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 145
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -2924,8 +3104,14 @@
     ]
   },
   "learnxpw": {
-    "failures": 1,
+    "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 528
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -3001,8 +3187,14 @@
     ]
   },
   "gutenberg": {
-    "failures": 11,
+    "failures": 12,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 503,
+        "ms": 325
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -3075,6 +3267,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 242
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -3145,6 +3343,12 @@
   "nta": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 328
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -3217,6 +3421,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 1812
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -3287,6 +3497,12 @@
   "cs50": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 341
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -3359,6 +3575,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 116
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -3429,6 +3651,12 @@
   "roadmap": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 52
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -3501,6 +3729,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 164
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -3571,6 +3805,12 @@
   "nasa": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 148
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -3643,6 +3883,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 123
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
         "code": 403,
@@ -3713,6 +3959,12 @@
   "safeguard": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 152
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
@@ -3785,6 +4037,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 586
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -3853,8 +4111,14 @@
     ]
   },
   "ncert": {
-    "failures": 11,
+    "failures": 12,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 0,
+        "ms": 687
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -3927,6 +4191,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 60
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
         "code": 403,
@@ -3991,6 +4261,12 @@
   "mega-dump": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 58
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
@@ -4057,6 +4333,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 55
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
         "code": 403,
@@ -4122,6 +4404,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "slow",
+        "code": 403,
+        "ms": 53
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "slow",
         "code": 403,
@@ -4184,8 +4472,14 @@
     ]
   },
   "cuet-portal": {
-    "failures": 10,
+    "failures": 11,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 0,
+        "ms": 50
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -4249,8 +4543,14 @@
     ]
   },
   "cuet-ngta": {
-    "failures": 10,
+    "failures": 11,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "down",
+        "code": 404,
+        "ms": 2244
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "down",
@@ -4317,6 +4617,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 102
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -4382,6 +4688,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 102
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -4441,6 +4753,12 @@
     "failures": 0,
     "history": [
       {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 748
+      },
+      {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
         "code": 200,
@@ -4499,6 +4817,12 @@
   "meowtv": {
     "failures": 0,
     "history": [
+      {
+        "at": "2026-11-30T07:48:41.345Z",
+        "status": "working",
+        "code": 200,
+        "ms": 523
+      },
       {
         "at": "2026-11-29T22:37:13.699Z",
         "status": "working",
